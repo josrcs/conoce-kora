@@ -35,6 +35,22 @@
         card.querySelector("[data-access-lead]").textContent = t("Entra a la plataforma con tu institución, tu perfil y tu documento.", "Sign in with your institution, your profile and your ID.");
       } else {
         url.textContent = t("El enlace aparecerá aquí", "The link will appear here");
+        if (C.demoUrl) {
+          card.querySelector("[data-access-lead]").textContent = t(
+            "Mientras llega el lanzamiento, pruébala con un colegio ficticio: entra como rector, docente, acudiente o estudiante.",
+            "Until launch, try it with a fictional school: sign in as a principal, teacher, parent or student."
+          );
+        }
+      }
+      // Demostración pública (colegios ficticios).
+      var demo = card.querySelector("[data-access-demo]");
+      var nota = card.querySelector("[data-access-demo-nota]");
+      if (demo && C.demoUrl) {
+        demo.href = C.demoUrl;
+        demo.hidden = false;
+        nota.hidden = false;
+        // Sin plataforma todavía, la demostración es el botón principal y "Disponible en 2027" pasa a segundo plano.
+        if (!C.koraUrl) btn.hidden = true;
       }
     }
     paint();
