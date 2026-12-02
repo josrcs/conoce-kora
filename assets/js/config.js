@@ -8,6 +8,11 @@ window.KORA_CONFIG = {
   // Cuando Kora esté lista, pega aquí el link, por ejemplo: "https://kora.app"
   koraUrl: "",
 
+  // Demostración pública de Kora con colegios ficticios (ver DEMO.md en el repositorio de Kora).
+  // Mientras esté vacío, no se muestra. Cuando la publiques, pega aquí su link,
+  // por ejemplo: "https://demo-kora.vercel.app". Aparece el botón "Probar la demostración".
+  demoUrl: "",
+
   // Fecha en que empieza el trimestre de lanzamiento (año, mes 1-12, día)
   lanzamiento: [2027, 1, 1],
 

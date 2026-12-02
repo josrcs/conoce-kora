@@ -32,6 +32,7 @@
 .access__btn { justify-content: center; }
 .access__btn.is-soon { background: rgba(255, 255, 255, .12); color: #fff; border-color: rgba(255, 255, 255, .25); box-shadow: none; }
 .access__btn.is-soon:hover { transform: none; background: rgba(255, 255, 255, .18); }
+.access__nota { margin: 0; font-size: .78rem; line-height: 1.35; color: #c4d2ef; text-align: center; }
 .access__card.is-live .access__url { border-style: solid; border-color: rgba(52, 211, 153, .6); color: #fff; }
 @media (max-width: 860px) { .access__card { grid-template-columns: auto 1fr; } .access__action { grid-column: 1 / -1; min-width: 0; } }
 @media (max-width: 520px) { .access__card { grid-template-columns: 1fr; } .access__mark { width: 84px; height: 84px; border-radius: 22px; } .access__mark img { width: 52px; } }
